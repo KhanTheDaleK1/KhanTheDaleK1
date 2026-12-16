@@ -46,7 +46,7 @@ Pineville, Louisiana (On-site) | Oct 2025 – Present
 *   Leading project management and network design for critical OT infrastructure upgrades.
 
 ### Electrical Engineer | Ta Chen International Inc.
-Texarkana, Texas (On-site) | Apr 2023 – Nov 2024
+Texarkana, Texas (On-site) | Apr 2023 – Nov 2025
 *   Managed and executed diverse electrical engineering projects, ensuring operational continuity and efficiency in manufacturing.
 
 ### Controls Field Service Technician | USNR
