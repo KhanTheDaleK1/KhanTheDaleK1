@@ -42,7 +42,7 @@ My primary focus is on driving reliability, efficiency, and cybersecurity within
 ## // PROFESSIONAL EXPERIENCE
 
 ### OT Systems Engineer | DIS-TRAN Steel, LLC
-Pineville, Louisiana (On-site) | Oct 2023 – Present
+Pineville, Louisiana (On-site) | Oct 2025 – Present
 *   Leading project management and network design for critical OT infrastructure upgrades.
 
 ### Electrical Engineer | Ta Chen International Inc.
